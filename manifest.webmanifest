@@ -1,0 +1,11 @@
+{
+  "name":"Sumi Go — Го с ботом","short_name":"Sumi Go","lang":"ru",
+  "description":"Го 19×19 с пятью уровнями сложности и японским подсчётом.",
+  "id":"./","start_url":"./","scope":"./","display":"standalone",
+  "background_color":"#f9f6ef","theme_color":"#f9f6ef",
+  "icons":[
+    {"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"assets/icon-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"assets/maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
